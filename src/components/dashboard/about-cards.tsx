@@ -3,7 +3,7 @@
 /**
  * 팀이 직접 만든 부분을 보여 주는 카드 (발표 피드백: "API 보다 팀의 노력이 보이게")
  *  - BuildStoryCard : 모으기 → 정리하기 → 분석하기 → 보여주기 4단계 + 각 단계의 실제 숫자(/api/stats)
- *  - StarRuleCard   : 미슐랭 별점 산식 (src/db/ui-api.ts memberScores 와 같은 기준)
+ *  - StarRuleCard   : 별점 산식 (src/db/ui-api.ts memberScores 와 같은 기준)
  *  - CollectStatusCard : 기관(인증키)별 자동 최신화 현황 — 성향·하루 한도·오늘 호출 수, 작업별 주기·마지막 성공·다음 예정
  *                        (/api/collect-status, scripts/auto 스케줄러가 남긴 collect_log). API 가 없는 배포에서는 카드를 숨김
  * 숫자는 전부 실제 집계. 불러오기 전이거나 실패하면 "—".
@@ -131,7 +131,7 @@ export function StarRuleCard({ className }: { className?: string }) {
     <Card className={cn("flex flex-col", className)}>
       <CardHeader
         icon={<Star className="size-4" />}
-        title="미슐랭 별점은 이렇게 매깁니다"
+        title="별점은 이렇게 매깁니다"
         subtitle="정당·이념 변수 없이 의정 실적만 봅니다"
       />
       <ol className="space-y-3 px-5 pt-4">

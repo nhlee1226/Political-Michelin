@@ -94,7 +94,7 @@ function useHeadline(
       };
     case "politicians":
       return {
-        title: ["정치인", "미슐랭 가이드"],
+        title: ["정치인", "별점 가이드"],
         desc: "국회 공개 데이터의 의정활동 지표만 보여줍니다. 정당·이념 변수는 포함되지 않습니다.",
         kpis: [
           { label: "추적 중인 의원", value: s?.members ?? null, caption: "제22대 국회", accent: true },

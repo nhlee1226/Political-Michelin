@@ -30,7 +30,7 @@ export interface Politician {
   pledgeRate: number; // 공약 이행률 (%)
   attendance: number; // 본회의 출석률 (%)
   bills: number; // 대표 발의 법안 수
-  michelin: 1 | 2 | 3; // 미슐랭 스타 (의정활동 종합 평가)
+  michelin: 1 | 2 | 3; // 별점 1~3 (의정활동 종합 평가)
 }
 
 export interface RegionIssue {
