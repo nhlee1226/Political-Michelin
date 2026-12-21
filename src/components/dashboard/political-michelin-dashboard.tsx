@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * PoliticalMichelinDashboard — <정치 미슐랭> 메인 대시보드 (페이지 루트 컴포넌트)
+ * PoliticalMichelinDashboard — <0° HUB · 제로 허브> 메인 대시보드 (페이지 루트 컴포넌트)
  * ------------------------------------------------------------------
  * 전역 상태
  *  - tab           : 상단 슬라이딩 탭 (탭별로 타이틀·KPI·그리드 구성이 바뀜, 레퍼런스 영상과 동일한 패턴)
@@ -94,7 +94,7 @@ function useHeadline(
       };
     case "politicians":
       return {
-        title: ["정치인", "미슐랭 가이드"],
+        title: ["정치인", "별점 가이드"],
         desc: "국회 공개 데이터의 의정활동 지표만 보여줍니다. 정당·이념 변수는 포함되지 않습니다.",
         kpis: [
           { label: "추적 중인 의원", value: s?.members ?? null, caption: "제22대 국회", accent: true },
@@ -321,7 +321,7 @@ export default function PoliticalMichelinDashboard({ initialTab = "map", initial
               의원·법안·표결(국회), 선거 결과·공약(선관위), 지역 지표(통계청), 정치 뉴스를 팀이 만든 수집기로 모아 정리했습니다. 의원 별점에는
               정당·이념 변수를 넣지 않습니다. 점선 테두리와 &quot;예시 데이터&quot; 띠는 데이터를 불러오지 못했을 때 대신 보이는 가상 데이터입니다.
             </p>
-            <p className="shrink-0">© 2026 정치 미슐랭 · 팀 [더 킹]</p>
+            <p className="shrink-0">© 2026 0° HUB · 팀 [더 킹]</p>
           </footer>
         </main>
       </div>

@@ -1,5 +1,5 @@
 /**
- * 정치 미슐랭 — Mock Data
+ * 0° HUB (제로 허브) — Mock Data
  * ------------------------------------------------------------------
  * ⚠️ 중립성 원칙
  *  - 모든 정당·정치인·뉴스·댓글은 "가상(fictional)" 데이터입니다.
@@ -30,7 +30,7 @@ export interface Politician {
   pledgeRate: number; // 공약 이행률 (%)
   attendance: number; // 본회의 출석률 (%)
   bills: number; // 대표 발의 법안 수
-  michelin: 1 | 2 | 3; // 미슐랭 스타 (의정활동 종합 평가)
+  michelin: 1 | 2 | 3; // 별점 1~3 (의정활동 종합 평가)
 }
 
 export interface RegionIssue {

@@ -20,10 +20,10 @@ const load = async (params: Props["params"]) => {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = await load(params).catch(() => null);
-  if (!p) return { title: "정치인 상세 | 정치 미슐랭" };
+  if (!p) return { title: "정치인 상세 | 0° HUB" };
   const role = p.kind === "member" ? `${p.party_id ?? "무소속"} · ${p.elect_type === "비례대표" ? "비례대표" : (p.district ?? "")}` : `${p.office} · ${p.sd_name}`;
   return {
-    title: `${p.name} | 정치 미슐랭`,
+    title: `${p.name} | 0° HUB`,
     description: `${p.name} (${role}) — 의정활동·법안·표결·선거 결과·뉴스를 공개 데이터로 한눈에.`,
   };
 }

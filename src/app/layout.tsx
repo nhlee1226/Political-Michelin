@@ -3,7 +3,7 @@ import "./globals.css";
 import { PoliticianLinkProvider } from "@/components/politician/politician-link";
 
 export const metadata: Metadata = {
-  title: "정치 미슐랭 | Political Michelin",
+  title: "0° HUB | 제로 허브",
   description: "지도 기반 인터페이스와 AI 분석으로 대한민국 정치 정보를 객관적으로 한눈에.",
 };
 

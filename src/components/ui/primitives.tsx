@@ -209,7 +209,7 @@ export function Skeleton({ className, style }: { className?: string; style?: Rea
 
 export function MichelinStars({ count, className }: { count: 1 | 2 | 3; className?: string }) {
   return (
-    <span className={cn("inline-flex items-center gap-0.5", className)} aria-label={`미슐랭 ${count}스타`}>
+    <span className={cn("inline-flex items-center gap-0.5", className)} aria-label={`별점 ${count}개 (3개 만점)`}>
       {[1, 2, 3].map((i) => (
         <Star
           key={i}

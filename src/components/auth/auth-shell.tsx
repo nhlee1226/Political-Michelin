@@ -27,8 +27,8 @@ export function AuthShell({
             <OneEye className="size-6" />
           </span>
           <span className="leading-tight">
-            <span className="block text-base font-bold tracking-tight">정치 미슐랭</span>
-            <span className="block text-[calc(10px*var(--fs))] font-medium tracking-[0.12em] text-ink-3">POLITICAL MICHELIN</span>
+            <span className="block text-base font-bold tracking-tight">0° HUB</span>
+            <span className="block text-[calc(10px*var(--fs))] font-medium tracking-[0.12em] text-ink-3">제로 허브</span>
           </span>
         </div>
 

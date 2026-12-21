@@ -4,7 +4,7 @@
  * 보조 카드
  *  - BiasReportCard    : AI 편향성 객관화 리포트 — 실제 편향 분석 집계(news_analysis·news_evidence, useStats).
  *                        분석된 기사 수 · 근거 문장 수 · 치우침 크기 분포. 진보·보수 방향은 나누지 않음
- *  - PoliticianTable   : 정치인 미슐랭 랭킹 테이블 — 실제 의원(별점·반영률·본회의 표결 수·참여율), API 가 안 될 때만 가상 의원을 예시로
+ *  - PoliticianTable   : 정치인 별점 랭킹 테이블 — 실제 의원(별점·반영률·본회의 표결 수·참여율), API 가 안 될 때만 가상 의원을 예시로
  */
 import * as React from "react";
 import { Bar, BarChart, Cell, ResponsiveContainer, Tooltip, XAxis } from "recharts";
@@ -126,7 +126,7 @@ const ALL_POLS: (Politician & { regionShort: string })[] = REGIONS.flatMap((r) =
 
 const REFLECT_HINT = "원안·수정가결 + 대안반영 ÷ 대표발의";
 const VOTE_HINT = "(찬성 + 반대 + 기권) ÷ 본회의 표결 대상 법안 · 22대에서 가결·부결된 법안 기준";
-const MOCK_RULE = "미슐랭 스타 = 공약 이행·출석·입법 실적의 가중 합산. 정당·이념 변수는 산식에 포함되지 않습니다.";
+const MOCK_RULE = "별점 = 공약 이행·출석·입법 실적의 가중 합산. 정당·이념 변수는 산식에 포함되지 않습니다.";
 
 /** 표 한 줄. 공식 데이터가 없는 지표는 null */
 interface TableRow {
@@ -231,7 +231,7 @@ export function PoliticianTable({
     <Card example={isMock} className={cn("flex flex-col", className)}>
       <CardHeader
         icon={<Users className="size-4" />}
-        title="정치인 미슐랭 가이드"
+        title="정치인 별점 가이드"
         subtitle="현역 의원 의정활동 지표 · 정당과 무관하게 지표 순 정렬"
         action={
           <Segmented<SortKey>
