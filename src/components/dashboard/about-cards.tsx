@@ -77,7 +77,7 @@ export function BuildStoryCard({ className }: { className?: string }) {
     <Card className={cn("flex flex-col", className)}>
       <CardHeader
         icon={<Hammer className="size-4 text-lime" />}
-        title="정치 미슐랭은 이렇게 만들었습니다"
+        title="0° HUB는 이렇게 만들었습니다"
         subtitle="팀 [더 킹] · 흩어진 공개 자료를 모아서 정리하고, 분석해서, 지도로 보여주기까지"
       />
       <ol className="grid gap-3 p-5 pt-4 sm:grid-cols-2 xl:grid-cols-4">

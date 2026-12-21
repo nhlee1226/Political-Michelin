@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ─────────────────────────────────────────────────────────────
-   정치 미슐랭 Design Tokens  (Dark Glassmorphism + Neon Accent)
+   0° HUB (제로 허브) Design Tokens  (Dark Glassmorphism + Neon Accent)
    ───────────────────────────────────────────────────────────── */
 @theme {
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
